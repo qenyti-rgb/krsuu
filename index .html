@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет студента | КРСУ</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            color: #333;
+        }
+        /* Шапка сайта */
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 5px solid #d32f2f;
+        }
+        .logo-text {
+            font-weight: bold;
+            font-size: 1.2em;
+            line-height: 1;
+        }
+        .student-name {
+            text-align: right;
+            font-size: 0.9em;
+        }
+
+        /* Контейнер сообщения */
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .alert-header {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            border-bottom: 1px solid #ffeeba;
+        }
+        .main-body {
+            padding: 30px;
+        }
+        h2 {
+            color: #003366;
+            margin-top: 0;
+        }
+        .payment-box {
+            margin-top: 30px;
+            padding: 20px;
+            border: 2px solid #003366;
+            border-radius: 10px;
+            text-align: center;
+            background-color: #fafafa;
+        }
+        .sum {
+            font-size: 32px;
+            font-weight: bold;
+            color: #d32f2f;
+            margin: 10px 0;
+        }
+
+        /* Стилизация Кьюар-кода */
+        .qr-image {
+            width: 250px; /* Размер кьюара */
+            height: auto;
+            margin: 20px auto;
+            display: block;
+            border: 1px solid #ccc;
+            padding: 5px;
+            background: #fff;
+        }
+
+        .instruction {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-text">
+        КРСУ<br>
+        <span style="font-size: 0.6em; font-weight: normal;">Кыргызско-Российский Славянский Университет</span>
+    </div>
+    <div class="student-name">
+        Студент: <strong>Альбина .А</strong><br>
+        ID: 20240915
+    </div>
+</header>
+
+<div class="container">
+    <div class="alert-header">
+        ⚠️ СИСТЕМНОЕ УВЕДОМЛЕНИЕ: ТРЕБУЕТСЯ ОПЛАТА
+    </div>
+    
+    <div class="main-body">
+        <h2>Уважаемая Альбина .А!</h2>
+        <p>Администрация университета уведомляет Вас о необходимости погашения части контрактного обучения.</p>
+        <p>Для продолжения обучения и доступа к экзаменационной сессии Вам необходимо внести платеж <strong>сегодня</strong>.</p>
+
+        <div class="payment-box">
+            <div class="instruction">Сумма к оплате (50% контракта):</div>
+            <div class="sum">40 000 СОМ</div>
+            
+            <img src="1000016584.jpg" alt="QR-код на оплату" class="qr-image">
+            
+            <div class="instruction" style="color: #003366;">Для оплаты контракта переведите по этому кьюару</div>
+            <p style="font-size: 0.8em; color: #666;">Сканируйте через любое банковское приложение (РСК, О!Деньги, Элкарт)</p>
+        </div>
+
+        <p style="margin-top: 25px; font-size: 0.9em; color: #555;">
+            * После оплаты система автоматически разблокирует Ваш личный кабинет в течение 1 часа.
+        </p>
+    </div>
+</div>
+
+<footer>
+    © 2026 ИСУ КРСУ. Все права защищены.
+</footer>
+
+</body>
+</html>
